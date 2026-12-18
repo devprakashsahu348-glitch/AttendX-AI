@@ -20,3 +20,4 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:24px 0;color:var
 .fgrid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 .fgrid p{margin:4px 0}.fb{display:flex;gap:8px;align-items:center;font-weight:700;color:var(--ink);font-size:16px}.fh{font-weight:700;color:var(--ink)}
 .fbot{border-top:1px solid var(--line);margin-top:22px;padding-top:14px}footer a{display:inline-flex;gap:6px;align-items:center}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0}.faq summary{cursor:pointer;font-weight:700}.faq p{margin:10px 0 0;color:var(--mut)}.mut{color:var(--mut)}figure{margin:0}figcaption{color:var(--mut);font-size:14px;margin-top:6px}.faq summary:focus-visible{outline:3px solid #7aa5d8;outline-offset:2px}
